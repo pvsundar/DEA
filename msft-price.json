@@ -1,8 +1,8 @@
 {
   "symbol": "MSFT",
-  "price": 475.46,
-  "asof": "Dec 1, 2026",
-  "session": "PUBLIC MARKET PRICE",
+  "price": 476.54,
+  "asof": "Closed at Dec 2, 2026 4:00 PM ET",
+  "session": "LATEST REGULAR CLOSE",
   "source": "Nasdaq public quote",
-  "updated_at_utc": "2026-12-02T07:42:51.650335+00:00"
+  "updated_at_utc": "2026-12-03T10:00:00.706653+00:00"
 }
