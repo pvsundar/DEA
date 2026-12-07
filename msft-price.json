@@ -1,8 +1,8 @@
 {
   "symbol": "MSFT",
-  "price": 450.02,
-  "asof": "Dec 4, 2026",
+  "price": 450.0,
+  "asof": "Dec 7, 2026 2:14 AM ET",
   "session": "PUBLIC MARKET PRICE",
   "source": "Nasdaq public quote",
-  "updated_at_utc": "2026-12-05T04:40:03.652348+00:00"
+  "updated_at_utc": "2026-12-07T07:14:42.857298+00:00"
 }
